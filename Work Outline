@@ -1,8 +1,14 @@
-Nice — that’s a great, ambitious question and it sits exactly where genomics, epidemiology and AI can do real causal sleuthing. Below I’ll give a practical, actionable roadmap you can start doing right away (matching the kind of bioinformatics / stats / R / Python skillset you’ve used before), plus concrete analysis ideas, code snippets/pipelines, and the strongest genetic approaches to argue *causality* (not just correlation).
+A great, ambitious question and it sits exactly where genomics, epidemiology and AI can do real causal sleuthing. 
+Below I’ll give a practical, actionable roadmap you can start doing right away 
+(matching the kind of bioinformatics / stats / R / Python skillset you’ve used before),
+plus concrete analysis ideas, code snippets/pipelines, 
+and the strongest genetic approaches to argue *causality* (not just correlation).
 
 # Goal (one-sentence)
 
-Use genetic evidence and AI / statistical models to show that environmental changes (pollution, diet, lifestyle, urbanization, etc.) are associated with *earlier onset* of chronic disease — and produce analyses that strengthen causal inference (temporality, dose–response, genetic instruments, replication).
+Use genetic evidence and AI / statistical models to show that environmental changes (pollution, diet, lifestyle, urbanization, etc.) 
+are associated with *earlier onset* of chronic disease — 
+and produce analyses that strengthen causal inference (temporality, dose–response, genetic instruments, replication).
 
 ---
 
